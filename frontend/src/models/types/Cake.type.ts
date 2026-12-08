@@ -1,0 +1,1 @@
+export type Cake_type = "chocolate" | "strawberry" | "drummer";
